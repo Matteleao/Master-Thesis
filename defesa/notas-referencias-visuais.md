@@ -16,7 +16,14 @@ Data: 29/11/2026. Arquivo de trabalho; ainda não foi aplicado aos slides.
 - **Slide 12:** aprovado, com ajustes:
   - deixar claro que 8 + 21 + 14 = 43;
   - dizer quais temas caem em cada categoria e porquê, de forma enxuta, sem copiar a tese nem poluir o slide.
-- **Slides 13 a 29:** críticas pendentes (o autor vai mandar).
+- **Slide 13 (cinco lacunas):** como está, não serve. Mostrar de onde vem cada lacuna, com que base, e o que ela é de fato. Sobretudo, justificar por que algo que nenhuma norma exige é classificado como lacuna. Argumentos da tese que sustentam isso:
+  - as lacunas não são defeitos da regulação (3.2);
+  - o dever formal é do promotor, mas é o trabalho do centro que decide se ele é cumprido;
+  - na cadeia de evidência do CER, o fabricante e o laboratório têm sistema exigido (ISO 13485, 14971 e 15189) e o centro não (3.2.1);
+  - a literatura mostra o custo dessa ausência: prática reativa e curva de aprendizagem sem acompanhamento.
+- **Slide 14 (domínios):** manter o funil 43 → −9 → −5 → −1 → 28 → 12 e a classificação por fase, de que o autor gostou. Melhorar a apresentação dos domínios em si.
+- **Slide 15 (registo):** muito simplório. Falta texto sobre o que foi analisado, como e por quê, e uma apresentação mais agradável dos dados.
+- **Slides 16 a 29:** críticas pendentes.
 
 ## 2. Referências visuais
 
