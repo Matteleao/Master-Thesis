@@ -68,3 +68,45 @@ Recomendação inicial: a direção 1 ou a 2, por causa dos documentos e tabelas
 - Apresentar uma storyline, não a ordem dos capítulos.
 - Focar no impacto e visualizar sempre que possível.
 - Conhecer a banca e preparar as perguntas prováveis.
+
+## 3. Versão 2 da apresentação (01/12/2026)
+
+Apresentação: https://claude.ai/artifact/75xLQZ9oXgCtoxFYZtCf1c (27 slides). O rascunho 1 continua em https://claude.ai/artifact/6pt1QEXiy3nskgkTJ2DxNh, para comparar.
+
+Identidade visual:
+- direção clara e académica: fundo creme, títulos em EB Garamond e texto em Public Sans;
+- uma cor por objetivo (O1 a O4), que marca os slides de resultados;
+- uma cor por pilar, igual à da Figura 4.3;
+- navegação por secção no topo.
+
+O que mudou em relação ao rascunho 1:
+- **Introdução:**
+  - linha do tempo em faixas (ICH, dispositivos, tese), com a ISO 14155:2026 dentro dela;
+  - fatores CtQ com a repartição promotor × centro;
+  - cinco condições com ícone e dado;
+  - instrumentos existentes num só slide: quem aplica e qual o papel do centro, mais o Maturity Model.
+- **Objetivos:** O1 a O4 ligados ao que cada um produz.
+- **Metodologia:**
+  - DSRM desenhada como processo, com atividades feitas e por fazer;
+  - três fontes de evidência como fluxos, sem capturas;
+  - cadeia 251 → 24 com as cores dos objetivos.
+- **Resultados:**
+  - comparação com o porquê de cada categoria;
+  - lacunas com origem e justificação;
+  - domínios com o funil e as fases;
+  - registo com o porquê, o como e os dados;
+  - requisitos com a origem;
+  - pilares em forma de casa;
+  - 24 instrumentos em três níveis, com o exemplo da secção 4.8;
+  - ICDL página a página, com destaques e recorte ampliado;
+  - ciclo de vida e escalabilidade.
+- **Discussão:** matriz de Gregor e Hevner, implicações, limitações e trabalho futuro.
+- **Conclusão:** os quatro objetivos com o resultado de cada um.
+
+Pendências:
+- datas da linha do tempo (slide 2);
+- data da defesa (capa);
+- confirmar a redação curta dos requisitos (Tabela 3.4);
+- frase final (proposta no slide 26);
+- slides de reserva;
+- idioma; duração (20 ou 30 min).
